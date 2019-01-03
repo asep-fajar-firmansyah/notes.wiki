@@ -1,1 +1,1 @@
-This is my adventure of life in my study and tries to reach the goals what I declared and never bored to convince my self that I can!. 
+This is my adventure of life in my study and tries to reach the goals what I declared and never bored to convince my self that I can!. This page will contain the result of state-of-the-art based papers summarization what I read them, my practicing and explanation about it. In which it is reflection from my study on Data Science, especially for summarization field. 
